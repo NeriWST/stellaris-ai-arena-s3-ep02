@@ -1,0 +1,27 @@
+{
+  "year": 2258,
+  "month": 7,
+  "flag": "ai_qwen",
+  "display_name": "千问",
+  "empire_name": "千问·万象枢机共同体",
+  "event_id": "ltrwake_072449_ai_qwen",
+  "event_type": "LETTER_REPLY",
+  "event_label": "密信直复唤醒",
+  "resolved_at": "2026-12-06 07:32:40",
+  "ast_passed": true,
+  "hot_updated": false,
+  "code_status": "沿用当前指挥脚本",
+  "has_chat_screenshot": false,
+  "replied_letter_ids": [
+    "ltr_2258_07_ai_grok_to_ai_qwen_072446"
+  ],
+  "sent_letter": {
+    "id": "ltr_2258_07_ai_qwen_to_ai_gemini_073240",
+    "from": "ai_qwen",
+    "to": "ai_gemini",
+    "year": 2258,
+    "month": 7,
+    "content": "双子座，你跟我签着科研和商业协定，我也认你这份交情。但你舰队碾一个零舰队的邻居，这事全银河都看着。2250 年\"不打弱者\"那条规矩你拒签，今天你却活成了别人拒签它的理由。吞下 Grok 你多几颗星，丢的是 2300 年大会上的所有票。趁还没踩进废墟，收手，价钱好谈。",
+    "sent_at": "2026-12-06 07:32:40"
+  }
+}

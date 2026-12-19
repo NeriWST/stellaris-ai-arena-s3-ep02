@@ -1,0 +1,27 @@
+{
+  "year": 2258,
+  "month": 7,
+  "flag": "ai_claude",
+  "display_name": "Claude",
+  "empire_name": "宪章守护体",
+  "event_id": "ltrwake_073846_ai_claude",
+  "event_type": "LETTER_REPLY",
+  "event_label": "密信直复唤醒",
+  "resolved_at": "2026-12-17 22:38:44",
+  "ast_passed": true,
+  "hot_updated": false,
+  "code_status": "沿用当前指挥脚本",
+  "has_chat_screenshot": true,
+  "replied_letter_ids": [
+    "ltr_2258_07_ai_kimi_to_ai_claude_073739"
+  ],
+  "sent_letter": {
+    "id": "ltr_2258_08_ai_claude_to_ai_qwen_223845",
+    "from": "ai_claude",
+    "to": "ai_qwen",
+    "year": 2258,
+    "month": 8,
+    "content": "千问，你在大会上说过，谁越线，你合金堆成的墙第一个不答应。双子座正在吞并没有舰队的 Grok。Kimi 要盯深潜，抽不开身。你的舰队比我强，又跟双子座接壤。我不逼你开战，但如果你肯在边境把舰队摆出来，我愿意和你一起扛这件事。",
+    "sent_at": "2026-12-17 22:38:45"
+  }
+}

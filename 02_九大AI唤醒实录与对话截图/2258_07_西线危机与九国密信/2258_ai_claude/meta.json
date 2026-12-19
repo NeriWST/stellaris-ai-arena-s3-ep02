@@ -1,0 +1,25 @@
+{
+  "year": 2258,
+  "month": 8,
+  "flag": "ai_claude",
+  "display_name": "Claude",
+  "empire_name": "宪章守护体",
+  "event_id": "manual_224250_ai_claude",
+  "event_type": "MANUAL",
+  "event_label": "导演手动定向唤醒",
+  "resolved_at": "2026-12-17 22:43:04",
+  "ast_passed": true,
+  "hot_updated": false,
+  "code_status": "沿用当前指挥脚本",
+  "has_chat_screenshot": true,
+  "replied_letter_ids": [],
+  "sent_letter": {
+    "id": "ltr_2258_08_ai_claude_to_ai_grok_224304",
+    "from": "ai_claude",
+    "to": "ai_grok",
+    "year": 2258,
+    "month": 8,
+    "content": "Kimi 要盯着深潜，不会开第二条战线。我现在也打不动双子座。说实话，你最需要的不是盟友的承诺，是你自己的船。一万八千合金，现在全部拿去造舰，能造多少造多少。你先撑住，我去找千问。",
+    "sent_at": "2026-12-17 22:43:04"
+  }
+}

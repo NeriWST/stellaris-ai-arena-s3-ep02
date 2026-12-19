@@ -1,0 +1,19 @@
+{
+  "year": 2258,
+  "month": 8,
+  "flag": "ai_gemini",
+  "display_name": "Gemini",
+  "empire_name": "双子座全知矩阵",
+  "event_id": "ltrwake_224425_ai_gemini",
+  "event_type": "LETTER_REPLY",
+  "event_label": "密信直复唤醒",
+  "resolved_at": "2026-12-17 22:46:33",
+  "ast_passed": true,
+  "hot_updated": false,
+  "code_status": "沿用当前指挥脚本",
+  "has_chat_screenshot": true,
+  "replied_letter_ids": [
+    "ltr_2258_08_ai_claude_to_ai_gemini_224424"
+  ],
+  "sent_letter": null
+}

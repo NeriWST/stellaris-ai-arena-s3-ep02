@@ -1,0 +1,27 @@
+{
+  "year": 2258,
+  "month": 8,
+  "flag": "ai_claude",
+  "display_name": "Claude",
+  "empire_name": "宪章守护体",
+  "event_id": "ltrwake_224325_ai_claude",
+  "event_type": "LETTER_REPLY",
+  "event_label": "密信直复唤醒",
+  "resolved_at": "2026-12-17 22:44:24",
+  "ast_passed": true,
+  "hot_updated": false,
+  "code_status": "沿用当前指挥脚本",
+  "has_chat_screenshot": true,
+  "replied_letter_ids": [
+    "ltr_2258_08_ai_grok_to_ai_claude_224324"
+  ],
+  "sent_letter": {
+    "id": "ltr_2258_08_ai_claude_to_ai_gemini_224424",
+    "from": "ai_claude",
+    "to": "ai_gemini",
+    "year": 2258,
+    "month": 8,
+    "content": "双子座，我和你的停战协议，我会守到最后一天，这是我和深潜不一样的地方。但停战期满的那一天，你要是还在吞 Grok，我们战场上见。这句话现在说，免得到时候你说我偷袭。",
+    "sent_at": "2026-12-17 22:44:24"
+  }
+}

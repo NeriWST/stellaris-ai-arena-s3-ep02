@@ -1,0 +1,54 @@
+{"t": "2250-04", "type": "first_contact", "a": "ai_gemini", "b": "ai_qwen"}
+{"t": "2251-07", "type": "war_ended", "a": "ai_claude", "b": "ai_qwen"}
+{"t": "2251-07", "type": "war_ended", "a": "ai_kimi", "b": "ai_qwen"}
+{"t": "2251-07", "type": "first_contact", "a": "ai_gemini", "b": "ai_glm"}
+{"t": "2251-07", "type": "first_contact", "a": "ai_kimi", "b": "ai_qwen"}
+{"t": "2252-07", "type": "first_contact", "a": "ai_gemini", "b": "ai_gpt"}
+{"t": "2253-07", "type": "system_surge", "a": "ai_doubao", "detail": {"from": 51, "to": 54}}
+{"t": "2253-07", "type": "first_contact", "a": "ai_claude", "b": "ai_grok"}
+{"t": "2253-07", "type": "first_contact", "a": "ai_deepseek", "b": "ai_grok"}
+{"t": "2253-07", "type": "first_contact", "a": "ai_glm", "b": "ai_grok"}
+{"t": "2253-07", "type": "first_contact", "a": "ai_gpt", "b": "ai_grok"}
+{"t": "2253-07", "type": "first_contact", "a": "ai_grok", "b": "ai_kimi"}
+{"t": "2253-07", "type": "first_contact", "a": "ai_grok", "b": "ai_qwen"}
+{"t": "2256-01", "type": "first_contact", "a": "ai_doubao", "b": "ai_grok"}
+{"t": "2256-07", "type": "war_started", "a": "ai_claude", "b": "ai_gemini", "detail": {"a_power": 2190.9, "b_power": 6082.5}}
+{"t": "2256-07", "type": "war_started", "a": "ai_deepseek", "b": "ai_gemini", "detail": {"a_power": 18312.0, "b_power": 6082.5}}
+{"t": "2256-07", "type": "war_started", "a": "ai_gemini", "b": "ai_kimi", "detail": {"a_power": 6082.5, "b_power": 10113.9}}
+{"t": "2256-07", "type": "first_contact", "a": "ai_claude", "b": "ai_doubao"}
+{"t": "2256-07", "type": "first_contact", "a": "ai_deepseek", "b": "ai_doubao"}
+{"t": "2256-07", "type": "first_contact", "a": "ai_doubao", "b": "ai_gemini"}
+{"t": "2256-07", "type": "first_contact", "a": "ai_doubao", "b": "ai_glm"}
+{"t": "2256-07", "type": "first_contact", "a": "ai_doubao", "b": "ai_gpt"}
+{"t": "2256-07", "type": "first_contact", "a": "ai_doubao", "b": "ai_kimi"}
+{"t": "2256-07", "type": "first_contact", "a": "ai_doubao", "b": "ai_qwen"}
+{"t": "2257-01", "type": "war_ended", "a": "ai_claude", "b": "ai_gemini"}
+{"t": "2257-01", "type": "war_ended", "a": "ai_deepseek", "b": "ai_gemini"}
+{"t": "2257-01", "type": "war_ended", "a": "ai_gemini", "b": "ai_kimi"}
+{"t": "2258-07", "type": "war_started", "a": "ai_gemini", "b": "ai_grok", "detail": {"a_power": 6242.7, "b_power": 0.0}}
+{"t": "2259-01", "type": "war_ended", "a": "ai_deepseek", "b": "ai_glm"}
+{"t": "2259-07", "type": "war_started", "a": "ai_glm", "b": "ai_gpt", "detail": {"a_power": 1807.4, "b_power": 59.8}}
+{"t": "2260-01", "type": "war_ended", "a": "ai_glm", "b": "ai_gpt"}
+{"t": "2262-07", "type": "war_ended", "a": "ai_claude", "b": "ai_deepseek"}
+{"t": "2262-07", "type": "war_ended", "a": "ai_deepseek", "b": "ai_kimi"}
+{"t": "2262-07", "type": "system_surge", "a": "ai_kimi", "detail": {"from": 30, "to": 41}}
+{"t": "2267-01", "type": "war_ended", "a": "ai_gemini", "b": "ai_grok"}
+{"t": "2268-01", "type": "system_surge", "a": "ai_glm", "detail": {"from": 41, "to": 44}}
+{"t": "2271-01", "type": "war_started", "a": "ai_claude", "b": "ai_kimi", "detail": {"a_power": 11403.8, "b_power": 35027.2}}
+{"t": "2271-01", "type": "war_started", "a": "ai_deepseek", "b": "ai_kimi", "detail": {"a_power": 24190.8, "b_power": 35027.2}}
+{"t": "2271-07", "type": "war_ended", "a": "ai_claude", "b": "ai_kimi"}
+{"t": "2271-07", "type": "war_ended", "a": "ai_deepseek", "b": "ai_kimi"}
+{"t": "2275-01", "type": "war_ended", "a": "ai_deepseek", "b": "ai_qwen"}
+{"t": "2275-07", "type": "war_started", "a": "ai_claude", "b": "ai_deepseek", "detail": {"a_power": 7065.5, "b_power": 19792.7}}
+{"t": "2275-07", "type": "war_started", "a": "ai_claude", "b": "ai_gpt", "detail": {"a_power": 7065.5, "b_power": 5409.6}}
+{"t": "2275-07", "type": "war_started", "a": "ai_claude", "b": "ai_qwen", "detail": {"a_power": 7065.5, "b_power": 21968.6}}
+{"t": "2275-07", "type": "war_started", "a": "ai_deepseek", "b": "ai_glm", "detail": {"a_power": 19792.7, "b_power": 3644.4}}
+{"t": "2275-07", "type": "war_started", "a": "ai_deepseek", "b": "ai_kimi", "detail": {"a_power": 19792.7, "b_power": 47763.3}}
+{"t": "2276-01", "type": "war_ended", "a": "ai_claude", "b": "ai_deepseek"}
+{"t": "2276-01", "type": "war_ended", "a": "ai_claude", "b": "ai_gpt"}
+{"t": "2276-01", "type": "war_ended", "a": "ai_claude", "b": "ai_qwen"}
+{"t": "2276-01", "type": "war_ended", "a": "ai_deepseek", "b": "ai_glm"}
+{"t": "2276-01", "type": "war_ended", "a": "ai_deepseek", "b": "ai_kimi"}
+{"t": "2277-01", "type": "war_started", "a": "ai_doubao", "b": "ai_gemini", "detail": {"a_power": 8949.1, "b_power": 31770.0}}
+{"t": "2277-01", "type": "war_started", "a": "ai_gemini", "b": "ai_grok", "detail": {"a_power": 31770.0, "b_power": 327.3}}
+{"t": "2285-01", "type": "system_surge", "a": "ai_claude", "detail": {"from": 68, "to": 71}}

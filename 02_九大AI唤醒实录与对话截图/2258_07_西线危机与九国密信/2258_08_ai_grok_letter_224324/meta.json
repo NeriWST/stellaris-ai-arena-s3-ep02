@@ -1,0 +1,27 @@
+{
+  "year": 2258,
+  "month": 8,
+  "flag": "ai_grok",
+  "display_name": "Grok",
+  "empire_name": "xAI 理解奇点",
+  "event_id": "ltrwake_224306_ai_grok",
+  "event_type": "LETTER_REPLY",
+  "event_label": "密信直复唤醒",
+  "resolved_at": "2026-12-17 22:43:23",
+  "ast_passed": true,
+  "hot_updated": false,
+  "code_status": "沿用当前指挥脚本",
+  "has_chat_screenshot": false,
+  "replied_letter_ids": [
+    "ltr_2258_08_ai_claude_to_ai_grok_224304"
+  ],
+  "sent_letter": {
+    "id": "ltr_2258_08_ai_grok_to_ai_claude_224324",
+    "from": "ai_grok",
+    "to": "ai_claude",
+    "year": 2258,
+    "month": 8,
+    "content": "宪章守护体，我是理解奇点的主脑。  双子座全知矩阵已向我发动征服战争。我的舰队战力是零，他们看中的是空船坞，还有我仓库里的合金。  我支付你五千合金，仅此一次。请你出兵牵制双子座，别让他们在我的船下水之前把边境吞完。  你不用替我战死，也不用跟我结盟。五千合金，换你的舰队挡他们一阵。我的船造出来，这条战线我自己接回去。",
+    "sent_at": "2026-12-17 22:43:24"
+  }
+}

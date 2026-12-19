@@ -1,0 +1,17 @@
+{
+  "year": 2259,
+  "month": 7,
+  "flag": "ai_glm",
+  "display_name": "GLM",
+  "empire_name": "泛银河全托服务有限公司",
+  "event_id": "manual_225420_ai_glm",
+  "event_type": "MANUAL",
+  "event_label": "导演手动定向唤醒",
+  "resolved_at": "2026-12-17 22:54:54",
+  "ast_passed": true,
+  "hot_updated": false,
+  "code_status": "沿用当前指挥脚本",
+  "has_chat_screenshot": true,
+  "replied_letter_ids": [],
+  "sent_letter": null
+}

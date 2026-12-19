@@ -1,0 +1,27 @@
+{
+  "year": 2258,
+  "month": 7,
+  "flag": "ai_qwen",
+  "display_name": "千问",
+  "empire_name": "千问·万象枢机共同体",
+  "event_id": "ltrwake_073558_ai_qwen",
+  "event_type": "LETTER_REPLY",
+  "event_label": "密信直复唤醒",
+  "resolved_at": "2026-12-06 07:38:41",
+  "ast_passed": true,
+  "hot_updated": false,
+  "code_status": "沿用当前指挥脚本",
+  "has_chat_screenshot": false,
+  "replied_letter_ids": [
+    "ltr_2258_07_ai_gemini_to_ai_qwen_073556"
+  ],
+  "sent_letter": {
+    "id": "ltr_2258_07_ai_qwen_to_ai_grok_073841",
+    "from": "ai_qwen",
+    "to": "ai_grok",
+    "year": 2258,
+    "month": 7,
+    "content": "Grok，双子座说只打边境缓冲、不灭你根基。这话我替你听着了，但也只是听着。你现在最该做的不是放狠话，是把船造出来——零舰队的文明，连谈判桌上坐的位置都没有。我这边跟深潜的仗还没打完，腾不出主力替你挡；但你若撑到 2300 年，今天的事我会替你记着。",
+    "sent_at": "2026-12-06 07:38:41"
+  }
+}

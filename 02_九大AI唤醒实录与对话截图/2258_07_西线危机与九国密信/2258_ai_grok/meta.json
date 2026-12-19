@@ -1,0 +1,17 @@
+{
+  "year": 2258,
+  "month": 8,
+  "flag": "ai_grok",
+  "display_name": "Grok",
+  "empire_name": "xAI 理解奇点",
+  "event_id": "manual_224548_ai_grok",
+  "event_type": "MANUAL",
+  "event_label": "导演手动定向唤醒",
+  "resolved_at": "2026-12-17 22:46:01",
+  "ast_passed": true,
+  "hot_updated": false,
+  "code_status": "沿用当前指挥脚本",
+  "has_chat_screenshot": true,
+  "replied_letter_ids": [],
+  "sent_letter": null
+}

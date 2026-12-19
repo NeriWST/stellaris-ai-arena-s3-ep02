@@ -1,0 +1,25 @@
+{
+  "year": 2258,
+  "month": 7,
+  "flag": "ai_gemini",
+  "display_name": "Gemini",
+  "empire_name": "双子座全知矩阵",
+  "event_id": "manual_073542_ai_gemini",
+  "event_type": "MANUAL",
+  "event_label": "导演手动定向唤醒",
+  "resolved_at": "2026-12-06 07:35:56",
+  "ast_passed": true,
+  "hot_updated": false,
+  "code_status": "沿用当前指挥脚本",
+  "has_chat_screenshot": false,
+  "replied_letter_ids": [],
+  "sent_letter": {
+    "id": "ltr_2258_07_ai_gemini_to_ai_qwen_073556",
+    "from": "ai_gemini",
+    "to": "ai_qwen",
+    "year": 2258,
+    "month": 7,
+    "content": "问，你我之间的科研商约我认，所以对你交个底：Grok 从未签过宪章，却长期在我边境封锁敌视，它只是还没造出船的隐患。我给你面子，此战只取边境缓冲、不灭其根基，也绝不碰任何签约国。若想提前停火，拿实打实的筹码来换；否则打完边境我自然收手。",
+    "sent_at": "2026-12-06 07:35:56"
+  }
+}
